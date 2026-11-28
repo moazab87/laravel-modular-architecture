@@ -1,6 +1,6 @@
 # Laravel Modular Architecture
 
-Catalog and Reviews demonstrate how to organize features inside one Laravel application. Each module owns its endpoints, services, data, and tests. Both share one configuration bootstrap, process, database connection, and deployment.
+A Laravel modular monolith with Catalog and Reviews. Each module owns its routes, services, migrations, and tests. A product lookup contract gives Reviews access to Catalog while both modules share one application and deployment.
 
 ## Features
 
