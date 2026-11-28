@@ -1,0 +1,21 @@
+{
+    "name": "showcase/laravel-modular-architecture",
+    "description": "Two Laravel feature modules in a single application.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4.1",
+        "ext-pdo_sqlite": "*",
+        "laravel/framework": "^13.0"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6",
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {"Modules\\": "Modules/"}
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
